@@ -52,3 +52,4 @@ def card_number_generator(start, stop):
         # Разбиваем на группы по 4 цифры
         formatted = " ".join([card_str[i:i + 4] for i in range(0, 16, 4)])
         yield formatted
+# Generator functions for transaction processing
